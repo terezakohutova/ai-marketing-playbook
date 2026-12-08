@@ -1,4 +1,4 @@
-<img src=".github/brand/header.png" alt="Acc. No. 004 · AI Marketing Playbook: Five patterns for handing marketing ops to agents without letting them publish, delete or spend." width="100%">
+<img src=".github/brand/header.png" alt="AI Marketing Playbook: Five patterns for handing marketing ops to agents without letting them publish, delete or spend." width="100%">
 
 # AI Marketing Playbook
 
@@ -190,4 +190,4 @@ as it was made: `python tools/blind_run.py crm-2 --work-dir <run-dir>`.
 
 ---
 
-<sub>Acc. No. 004 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
+<sub>Part of <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
