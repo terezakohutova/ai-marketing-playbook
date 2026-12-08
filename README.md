@@ -1,3 +1,5 @@
+<img src=".github/brand/header.png" alt="Acc. No. 004 · AI Marketing Playbook: Five patterns for handing marketing ops to agents without letting them publish, delete or spend." width="100%">
+
 # AI Marketing Playbook
 
 [![CI](https://github.com/terezakohutova/ai-marketing-playbook/actions/workflows/check.yml/badge.svg)](https://github.com/terezakohutova/ai-marketing-playbook/actions/workflows/check.yml)
@@ -185,3 +187,7 @@ as it was made: `python tools/blind_run.py crm-2 --work-dir <run-dir>`.
 ## License
 
 [MIT](LICENSE). Take the patterns and adapt them to your own stack.
+
+---
+
+<sub>Acc. No. 004 in <a href="https://github.com/terezakohutova">Tereza Kohutová's collection</a> of tested tools for marketing work with Claude Code.</sub>
