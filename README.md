@@ -1,4 +1,4 @@
-<img src=".github/brand/header.png" alt="AI Marketing Playbook: Five patterns for handing marketing ops to agents without letting them publish, delete or spend." width="100%">
+<img src=".github/brand/header.png" alt="AI Marketing Playbook: Seven patterns for handing marketing ops to agents without letting them publish, delete or spend." width="100%">
 
 # AI Marketing Playbook
 
@@ -6,7 +6,9 @@
 
 A big share of marketing at a small brand is operations: the partner and
 affiliate CRM, the same products listed on several marketplaces, outreach
-drafts, and automations that run every night. These are five patterns for
+drafts, the cleanup after a sale, meeting notes, and automations that run
+every night.
+These are seven patterns for
 handing that work to an AI agent without letting it publish, delete or
 spend on its own. Two of them ship as working Claude Code agents, tested
 blind against data they have never seen.
@@ -76,7 +78,9 @@ S5  morning-digest/2026-10-12                digest sent with 0 items
 | [Partner CRM steward](partner-crm-steward.md) | Keep a partner database honest: duplicates, contradicting statuses, missing next steps, cooling relationships, bounced contacts and silently dead automations | **Runnable:** [agent](.claude/agents/crm-steward.md), 3 clean + 1 messy dataset, blind runs, scorer, [apply step](examples/apply/) |
 | [Safe scheduled agents](safe-scheduled-agents.md) | Let an agent run every night without quietly breaking things, and notice when it stops running | **Runnable check:** [run-log checker](tools/run_log_check.py) with a [healthy and a broken log](examples/scheduled/) |
 | [Draft-first outreach](draft-first-outreach.md) | Let an agent write and stage outbound content across many channels without giving it the job of publishing | **Runnable check:** [queue checker](tools/outreach_check.py) (approval before send, approved text = sent text, cooldown, exclusions) with an [example queue](examples/outreach/) |
+| [Campaign shutdown](campaign-shutdown.md) | Find every place a sale or coupon still lives after it ended, with proof per place, without giving an agent the off switches | **Runnable check:** [checklist checker](tools/shutdown_check.py) (every place covered, PASS with evidence checked after the end, owner per open row, no early close) with an [example checklist](examples/shutdown/) |
 | [Photo-to-multichannel listing](photo-to-multichannel-listing.md) | Turn one photoshoot into ready-to-review copy for every sales channel | Design note only |
+| [Meeting recording to notes](meeting-recording-to-notes.md) | Get a recorded meeting or webinar into the right notes page, facts only, action items as a proposal | Design note only |
 
 ## How it fits together
 

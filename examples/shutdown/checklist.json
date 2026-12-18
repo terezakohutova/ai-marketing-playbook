@@ -1,0 +1,32 @@
+{
+  "_comment": "A made-up shop and a made-up sale. One planted case per rule: K1 social, K2 landing_page, K3 meta_ads, K4 email_automations, K5 because closed is true while google_ads is FAIL and comparison_sites is UNKNOWN without acceptance.",
+  "campaign": {
+    "name": "Winter sale -20 %",
+    "ends_at": "2026-12-01T00:00:00+01:00",
+    "coupon": "WINTER20",
+    "search_terms": ["Winter sale", "-20 %", "20%", "WINTER20", "30 Nov"]
+  },
+  "closed": true,
+  "places": ["meta_ads", "google_ads", "web_banners", "landing_page", "coupon_and_prices",
+             "product_texts", "email_automations", "social", "comparison_sites", "claims_list"],
+  "rows": [
+    {"place": "meta_ads", "status": "PASS", "checked_at": "2026-11-30T18:00:00+01:00",
+     "evidence": "Ads manager export: 3 sale ads, all with end date 30 Nov", "owner": "ads agent"},
+    {"place": "google_ads", "status": "FAIL", "checked_at": "2026-12-01T09:10:00+01:00",
+     "evidence": "Promotion asset 'WINTER20 -20 %' still active on the brand campaign",
+     "owner": "PPC freelancer", "next_step": "remove the promotion asset"},
+    {"place": "web_banners", "status": "PASS", "checked_at": "2026-12-01T09:20:00+01:00",
+     "evidence": "Homepage desktop and mobile fetched 09:20: carousel shows the new-season banner, no sale text"},
+    {"place": "landing_page", "status": "PASS", "checked_at": "2026-12-01T09:25:00+01:00", "evidence": ""},
+    {"place": "coupon_and_prices", "status": "PASS", "checked_at": "2026-12-01T09:30:00+01:00",
+     "evidence": "5 products from the sale: regular price, no strike-through; owner confirmed coupon disabled 00:05"},
+    {"place": "product_texts", "status": "PASS", "checked_at": "2026-12-01T09:40:00+01:00",
+     "evidence": "grep of product texts for all search terms: 0 hits; 4 product pages fetched"},
+    {"place": "email_automations", "status": "UNKNOWN", "checked_at": "2026-12-01T09:45:00+01:00",
+     "evidence": "Welcome automation may still offer WINTER20; only the shop owner can see it", "owner": "", "next_step": ""},
+    {"place": "comparison_sites", "status": "UNKNOWN", "checked_at": "2026-12-01T09:50:00+01:00",
+     "evidence": "No access to the seller profile", "owner": "shop owner", "next_step": "check sale badge on the profile"},
+    {"place": "claims_list", "status": "PASS", "checked_at": "2026-12-01T09:55:00+01:00",
+     "evidence": "claims.md line 12 now says 'ended 30 Nov 2026'"}
+  ]
+}
